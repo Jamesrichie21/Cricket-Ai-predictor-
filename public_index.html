@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Cricket AI Predictor - IPL 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>🏏 Cricket AI Predictor</h1>
+            <p class="subtitle">IPL 2026 | Data as of April 14, 2026</p>
+        </header>
+
+        <div class="team-selectors">
+            <div class="team-card">
+                <h2>Team A</h2>
+                <select id="teamA" class="team-select">
+                    <option value="">Select Team A</option>
+                </select>
+                <div id="playersA" class="players-list"></div>
+            </div>
+
+            <div class="vs-divider">
+                <span>⚡ VS ⚡</span>
+            </div>
+
+            <div class="team-card">
+                <h2>Team B</h2>
+                <select id="teamB" class="team-select">
+                    <option value="">Select Team B</option>
+                </select>
+                <div id="playersB" class="players-list"></div>
+            </div>
+        </div>
+
+        <button id="predictBtn" class="predict-btn">🔮 PREDICT WINNER</button>
+
+        <div id="result" class="result-card hidden">
+            <div class="result-header">
+                <h2>📊 PREDICTED OUTCOME</h2>
+            </div>
+            <div id="predictionContent"></div>
+        </div>
+
+        <footer>
+            <p>⚠️ AI simulation based on 10,000 Monte Carlo runs</p>
+            <p style="font-size: 9px; margin-top: 5px;">Data: IPL 2026 updated till April 14</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

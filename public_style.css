@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(135deg, #0a0a1a 0%, #1a1a3e 100%);
+    min-height: 100vh;
+    padding: 12px;
+}
+
+.app-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 28px;
+    padding: 20px 16px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 26px;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    color: #ffd700;
+    font-size: 11px;
+    margin-top: 4px;
+    opacity: 0.9;
+}
+
+.team-selectors {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.team-card {
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 20px;
+    padding: 14px;
+}
+
+.team-card h2 {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.team-select {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 14px;
+    border: none;
+    background: #2a2a44;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.players-list {
+    margin-top: 10px;
+    max-height: 180px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+.player-item {
+    background: rgba(255, 255, 255, 0.08);
+    margin: 5px 0;
+    padding: 8px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.player-name {
+    color: #fff;
+    font-weight: 600;
+}
+
+.player-rating {
+    color: #ffd700;
+    font-size: 10px;
+    background: rgba(0,0,0,0.3);
+    padding: 2px 8px;
+    border-radius: 20px;
+}
+
+.vs-divider {
+    text-align: center;
+    color: #ffd700;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.predict-btn {
+    width: 100%;
+    padding: 16px;
+    font-size: 18px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+    color: white;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+    box-shadow: 0 4px 15px rgba(238, 90, 36, 0.3);
+}
+
+.predict-btn:active {
+    transform: scale(0.97);
+}
+
+.predict-btn:disabled {
+    opacity: 0.6;
+    transform: none;
+}
+
+.result-card {
+    margin-top: 20px;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+    padding: 18px;
+    border: 1px solid rgba(255, 215, 0, 0.2);
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.result-header h2 {
+    color: #ffd700;
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.win-percentage {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.team-a-percent, .team-b-percent {
+    text-align: center;
+    flex: 1;
+}
+
+.percentage {
+    font-size: 32px;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+.scores {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+    padding: 15px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 16px;
+}
+
+.score-card {
+    text-align: center;
+    flex: 1;
+}
+
+.score-number {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.result-text {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffd700;
+    margin: 15px 0;
+    padding: 10px;
+    background: rgba(0,0,0,0.3);
+    border-radius: 12px;
+}
+
+.key-players {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-size: 11px;
+    color: #ccc;
+    gap: 10px;
+}
+
+.key-players div {
+    background: rgba(255,255,255,0.05);
+    padding: 8px;
+    border-radius: 10px;
+    flex: 1;
+    text-align: center;
+}
+
+.confidence {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #ffd700;
+    font-weight: 500;
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 9px;
+    color: #666;
+}
+
+@media (min-width: 500px) {
+    .team-selectors {
+        flex-direction: row;
+        gap: 12px;
+    }
+    .team-card {
+        flex: 1;
+    }
+    .vs-divider {
+        display: flex;
+        align-items: center;
+        padding: 0 5px;
+    }
+    body {
+        padding: 20px;
+    }
+}
